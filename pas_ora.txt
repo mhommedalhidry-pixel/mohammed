@@ -1,0 +1,6 @@
+
+http://localhost:5560/isqlplus/
+
+
+
+system/a1@orcl
