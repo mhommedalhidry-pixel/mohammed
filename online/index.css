@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+
+:root {
+    --ink: #10243e;
+    --brand: #0f766e;
+    --brand-dark: #0b5750;
+    --accent: #f4a72c;
+    --page: #eef2f6;
+    --line: #d7dee8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 32px 16px;
+    direction: rtl;
+    font-family: 'Tajawal', sans-serif;
+    color: var(--ink);
+    background: linear-gradient(180deg, var(--ink) 0 300px, var(--page) 300px);
+}
+
+.main {
+    width: min(480px, 100%);
+    background: #fff;
+    border-radius: 18px;
+    border-top: 6px solid var(--accent);
+    box-shadow: 0 20px 50px rgba(16, 36, 62, .22);
+    padding: 28px;
+}
+
+h2 {
+    margin: 0 0 16px;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.main img {
+    display: block;
+    width: 100%;
+    max-width: 240px;
+    max-height: 200px;
+    object-fit: contain;
+    margin: 0 auto 18px;
+}
+
+br {
+    display: none;
+}
+
+input {
+    display: block;
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 13px 14px;
+    font: 500 16px 'Tajawal', sans-serif;
+    text-align: right;
+    border: 1.5px solid var(--line);
+    border-radius: 10px;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--brand);
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, .18);
+}
+
+label,
+button {
+    display: block;
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    font: 700 16px 'Tajawal', sans-serif;
+    cursor: pointer;
+    transition: background .2s;
+}
+
+label {
+    color: var(--brand);
+    border: 2px dashed var(--brand);
+}
+
+label:hover {
+    background: #e6f4f2;
+}
+
+button {
+    border: none;
+    color: #fff;
+    background: var(--brand);
+}
+
+button:hover {
+    background: var(--brand-dark);
+}
+
+a {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--brand);
+    text-decoration: underline;
+}
+
+p {
+    margin-top: 20px;
+    color: #64748b;
+}
